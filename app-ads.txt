@@ -1,1 +1,1 @@
-# Filled in by make_legal.py once your AdMob App ID is in AdIds.cs.
+google.com, pub-9137688561068153, DIRECT, f08c47fec0942fa0

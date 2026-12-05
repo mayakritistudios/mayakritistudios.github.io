@@ -1,0 +1,1 @@
+# Filled in by make_legal.py once your AdMob App ID is in AdIds.cs.
